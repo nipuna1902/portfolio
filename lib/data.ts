@@ -1,0 +1,15 @@
+export const resumeUrl = "/Nipuna%20Mahakur.pdf";
+export const linkedinUrl = "https://www.linkedin.com/in/nipuna-mahakur-f19022006";
+export const projects = [
+  { id:"docly", name:"Docly", blend:"Real-time collaboration.", tagline:"A real-time collaborative document editor.", tags:["REACT","TYPESCRIPT","NODE.JS","POSTGRESQL","REDIS","SOCKET.IO","DOCKER"], copy:"Six services working as one: Redis cache-aside with a 60-second TTL and write-through invalidation cuts Postgres reads; atomic versioning returns HTTP 409 on conflicts; Socket.IO rooms stay in sync across instances via Redis Pub/Sub.", repo:"https://github.com/nipuna1902/docly", demo:"https://docly-gamma.vercel.app", receipt:["6-SERVICE ARCHITECTURE","REDIS CACHE, 60s TTL","SOCKET.IO REAL-TIME SYNC","HTTP 409 CONFLICT HANDLING"] },
+  { id:"tokenguard", name:"TokenGuard", blend:"AI systems, made accountable.", tagline:"An AI infrastructure cost audit platform.", tags:["NEXT.JS","TYPESCRIPT","SUPABASE","GEMINI API","RESEND","VERCEL"], copy:"Audits AI tooling across five cost dimensions using deterministic business heuristics. Gemini 2.5 Flash writes the executive summary while every financial number stays isolated in code. Supabase, Gemini and Resend are wired end-to-end with bot protection and dynamic SEO metadata.", repo:"https://github.com/nipuna1902", receipt:["5 COST AUDIT DIMENSIONS","FINANCIALS STAY IN CODE","SUPABASE + GEMINI + RESEND","SHAREABLE AUDIT REPORTS"] },
+  { id:"baazario", name:"Baazario", blend:"Technology for local commerce.", tagline:"A smart procurement platform for street vendors.", tags:["REACT","NODE.JS","EXPRESS","MONGODB","JWT"], copy:"A full-stack procurement platform where street vendors coordinate group wholesale orders. JWT auth, vendor groups, bulk ordering and delivery scheduling span 5+ REST endpoints; the schema leaves room for AI-assisted ordering later.", repo:"https://github.com/nipuna1902", receipt:["VENDOR GROUP ORDERS","JWT-AUTHENTICATED FLOWS","BULK ORDERING + DELIVERY","5+ REST ENDPOINTS"] },
+  { id:"codna", name:"CoDNA", blend:"Decode the codebase.", tagline:"AI-powered software intelligence for understanding why code exists.", tags:["NEXT.JS","REACT","TYPESCRIPT","TAILWIND CSS","TURBOREPO","NPM WORKSPACES"], copy:"An early-stage monorepo exploring how AI can explain complex codebases through source code, commit history, pull requests, issues, and documentation. The current foundation includes a Next.js frontend, Turborepo, npm workspaces, and project documentation. Backend services are planned next.", repo:"https://github.com/nipuna1902/CoDNA", receipt:["NEXT.JS FRONTEND FOUNDATION","TURBOREPO MONOREPO","NPM WORKSPACES","AI CODEBASE INTELLIGENCE"] }
+] as const;
+export const skills = [
+  {group:"LANGUAGES", items:["TypeScript","JavaScript","Java","C++","SQL"]},
+  {group:"FRAMEWORKS", items:["React","Next.js","Node.js","Express"]},
+  {group:"DATABASES & TOOLS", items:["PostgreSQL","MongoDB","Redis","Docker","Git"]}
+];
+
+export const spokenLanguages = ["English", "Hindi", "Odia"] as const;
